@@ -53,6 +53,7 @@ Background in **organizational advisory roles in rehabilitation care**, contribu
 ### 🍓 Raspberry Pi forum posts
 
 - [GUIDE: Full GNOME on Raspberry Pi OS Lite (Ubuntu-style)](https://forums.raspberrypi.com/viewtopic.php?t=373028#p2233233)
+- [Desktop Settings for GNOME - Making it easier to customise](https://forums.raspberrypi.com/viewtopic.php?t=402045#p2394118)
 - [INSTALL: Signal Desktop for Raspberry Pi OS
 ](https://forums.raspberrypi.com/viewtopic.php?t=387491#p2313410)
 - [INSTALL: Sunshine and Moonlight instead VPN, RDP, SteamLink](https://forums.raspberrypi.com/viewtopic.php?t=387996#p2315741)
@@ -67,5 +68,4 @@ Background in **organizational advisory roles in rehabilitation care**, contribu
 - [RPi 500+ LED Controller for RGB Keyboard](https://forums.raspberrypi.com/viewtopic.php?t=397680#p2372473)
 - [Locale Codes for    sudo dpkg-reconfigure locales](https://forums.raspberrypi.com/viewtopic.php?t=398271#p2375720)
 - [INSTALL: RPi HDMI Audio 5.1 for GNOME — Dolby Digital & DTS over optical](https://forums.raspberrypi.com/viewtopic.php?t=400939#p2388810)
-- [Yaru Themes for Debian Trixie / Raspberry Pi OS GNOME](https://forums.raspberrypi.com/viewtopic.php?t=402045#p2394118)
-- [Raspberry Pi forum post (401403)](https://forums.raspberrypi.com/viewtopic.php?t=401403#p2390909)
+- [INSTALL: Resources 1.10.2 DEB for Raspberry Pi OS](https://forums.raspberrypi.com/viewtopic.php?t=401403#p2390909)
